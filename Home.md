@@ -1,6 +1,6 @@
-Using programming in AutoCAD we can generate any combination of "**Geometrifying Trigonometry NARRAYS Debashis Bhunia(C)**" for **Addition And Subtraction**. 
+Using programming in AutoCAD we can generate any combination of "**Geometrifying Trigonometry NARRAYS Debashis Bhunia(C)**" for **Addition**. 
 
-**Here are few sample of Geometrifying Trigonometry NARRAYS for (Cosθ + Sinθ)^n and (Cosθ - Sinθ)^n** 
+**Here are few sample of Geometrifying Trigonometry NARRAYS for (Cosθ + Sinθ)^n** 
 
 **For (CosΘ + SinΘ)^16 with Addition Form â, Multiplication form ô and Θ = 30°**
 
